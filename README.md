@@ -14,7 +14,7 @@ FitLife Wellness Centre Database System uses a 3NF relational database with web-
 - Data manipulation reports: Member Activity Summary, Class Schedule, Trainer Performance Report, Membership Fee Report, and Top 5 Most Popular Programs
 
 ## Demo
-- Report & ERD: Team08_103615_102511_104462_106256_106704_Report.pdf
+- Report & ERD: [Report](Team08_103615_102511_104462_106256_106704_Report.pdf)
 
 ## Tech Stack
 - Database: Relational SQL database 
